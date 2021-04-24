@@ -1,5 +1,8 @@
 # Requirements
 
+## External Libraries
+* System must use [PTI.Microservices.Library](https://github.com/efonsecab/PTI.Microservices.Library)
+
 ## Login
 * System must allow users to Log In with: Twitter, Facebook, and Local Accounts using Azure AD B2C
 
