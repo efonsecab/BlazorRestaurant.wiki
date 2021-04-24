@@ -1,0 +1,1 @@
+[Blazor Restaurant - Diagram](https://efonsecabhotmail-my.sharepoint.com/:u:/g/personal/eduardo_fonseca_pticostarica_com/ERExpgOCHl5Mq04FqS3xB-gB0qGvfpQ4w8UD37iXiE13Tg?e=EY06u6)
