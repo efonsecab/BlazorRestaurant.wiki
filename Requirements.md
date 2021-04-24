@@ -10,6 +10,10 @@
 * System must allow admins to Add Food Products
 * System must allow admins to Add, Edit, and Delete Roles
 * System must allow admins to Add Users to Roles as Well as Remove them from Roles
+* System must allow admins to Add Promos
+
+## Promos
+* System must display Promos in Home page, to everyone.
 
 ## Orders
 * System must allow logged in Users to order food.
