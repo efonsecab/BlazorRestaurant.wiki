@@ -1,7 +1,7 @@
 # Requirements
 
 ## Login
-* System must allow users to Log In with: Twitter, Facebook, and Local Accounts.
+* System must allow users to Log In with: Twitter, Facebook, and Local Accounts using Azure AD B2C
 
 ## Sections
 * System must have two sections: 1. Admins 2. Users
@@ -10,6 +10,9 @@
 * System must allow admins to Add Food Products
 * System must allow admins to Add, Edit, and Delete Roles
 * System must allow admins to Add Users to Roles as Well as Remove them from Roles
+
+## Orders
+* System must allow logged in Users to order food.
 
 ## Other
 * System must support Localization. Initial Languages supported will be: 1. Spanish (Main) 2. English
