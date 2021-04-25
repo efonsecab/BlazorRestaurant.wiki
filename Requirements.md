@@ -1,7 +1,8 @@
 # Requirements
 
 ## External Libraries
-* System must use [PTI.Microservices.Library](https://github.com/efonsecab/PTI.Microservices.Library) to speed up development.
+* System must use [PTI.Microservices.Library](https://github.com/efonsecab/PTI.Microservices.Library) to speed up development 
+of Azure related functionality, e.g. Azure Storage, Azure Speech, Azure Translator.
 
 ## Best Practices and Complexity
 * System must use Best Practices and Recommended Patterns, but without falling into over-architecture, and over-complexity, 
