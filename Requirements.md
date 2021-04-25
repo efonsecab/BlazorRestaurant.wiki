@@ -28,6 +28,7 @@ System will be preconfigured with
 * System must have two sections: 1. Admins 2. Users
 
 ## Admin Pages
+* System must allow admins to Configure the Restaurant Profile: including Restaurant Full Address.
 * System must allow admins to Add Images, these will be stored using Azure Blob Storage.
 * System must allow admins to Add Food Products
 * System must allow admins to Add, Edit, and Delete Roles
@@ -40,6 +41,9 @@ System will be preconfigured with
 
 ## Orders
 * System must allow logged in Users to order food.
+
+## Optimized Delivery Routes
+* System must be cable of recommending optimized Delivery Routes for the orders. PTI.Microservices.Library must be used for this.
 
 ## Other
 * System must support Localization. Initial Languages supported will be: 1. Spanish (Main) 2. English
