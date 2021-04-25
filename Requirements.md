@@ -10,6 +10,7 @@ therefore we are purposely avoiding using CQRS and Mediator Patterns.
 
 ## Automated Testing
 * Right from the start, the system must have Integration Tests using MSTest.
+* We are purposely avoiding mocking in pro of using TestServer in order to execute the logic as close as possible to the Real Scenarios.
 
 ## Roles
 System will have two roles: 1. Admin, 2. User. These roles will be managed using the database in order to avoid modified the Azure AD B2C app manifest for application roles.
