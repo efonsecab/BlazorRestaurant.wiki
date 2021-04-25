@@ -10,6 +10,15 @@ therefore we are purposely avoiding using CQRS and Mediator Patterns.
 ## Automated Testing
 * Right from the start, the system must have Integration Tests using MSTest.
 
+## Roles
+System will have two roles: 1. Admin, 2. User. These roles will be managed using the database in order to avoid modified the Azure AD B2C app manifest for application roles.
+
+## Initial Data
+System will be preconfigured with 
+* Roles
+* * Admin
+* * User
+
 ## Login
 * System must allow users to Log In with: Twitter, Facebook, and Local Accounts using Azure AD B2C
 
