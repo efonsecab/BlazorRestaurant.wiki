@@ -3,6 +3,10 @@
 ## External Libraries
 * System must use [PTI.Microservices.Library](https://github.com/efonsecab/PTI.Microservices.Library) to speed up development.
 
+## Best Practices and Complexity
+* System must use Best Practices and Recommended Patterns, but without falling into over-architecture, and over-complexity, 
+therefore we are purposely avoiding using CQRS and Mediator Patterns.
+
 ## Automated Testing
 * Right from the start, the system must have Integration Tests using MSTest.
 
