@@ -35,6 +35,8 @@ System will be preconfigured with
 * System must allow admins to see a the List of Users in the System.
 * System must allow admins to Add Users to Roles as Well as Remove them from Roles
 * System must allow admins to Add Promos
+* System must allow admins to Add Delivery Sources, these are the places orders can be delivered from.
+* System must allow admins to Set a Delivery Source for the desired orders. System will recommend Delivery Sources based on Order Destination Address.
 
 ## Promos
 * System must display Promos in Home page, to everyone.
