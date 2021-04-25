@@ -26,6 +26,7 @@ System will be preconfigured with
 * System must have two sections: 1. Admins 2. Users
 
 ## Admin Pages
+* System must allow admins to Add Images, these will be stored using Azure Blob Storage.
 * System must allow admins to Add Food Products
 * System must allow admins to Add, Edit, and Delete Roles
 * System must allow admins to Add Users to Roles as Well as Remove them from Roles
