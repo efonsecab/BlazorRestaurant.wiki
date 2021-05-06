@@ -31,7 +31,6 @@ System will be preconfigured with
 * System must allow admins to Configure the Restaurant Profile: including Restaurant Full Address.
 * System must allow admins to Add Images, these will be stored using Azure Blob Storage.
 * System must allow admins to Add Food Products
-* System must allow admins to Add, Edit, and Delete Roles
 * System must allow admins to see a the List of Users in the System.
 * System must allow admins to Add Users to Roles as Well as Remove them from Roles
 * System must allow admins to Add Promos
